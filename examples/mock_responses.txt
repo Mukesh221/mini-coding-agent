@@ -1,0 +1,23 @@
+The divide function multiplies instead of dividing.
+
+calc.py
+<<<<<<< SEARCH
+def divide(a, b):
+    return a * b
+=======
+def divide(a, b):
+    return a / b
+>>>>>>> REPLACE
+=== NEXT RESPONSE ===
+The tests expect a ValueError when dividing by zero, so guard against it.
+
+calc.py
+<<<<<<< SEARCH
+def divide(a, b):
+    return a * b
+=======
+def divide(a, b):
+    if b == 0:
+        raise ValueError("cannot divide by zero")
+    return a / b
+>>>>>>> REPLACE
