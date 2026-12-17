@@ -1,7 +1,6 @@
 # mini-coding-agent
 
-A toy AI coding assistant (think "tiny Cursor / Claude Code") built to make the
-HLD discussion concrete. Pure Python standard library, no dependencies.
+A toy AI coding assistant (think "tiny Cursor / Claude Code"). Pure Python standard library, no dependencies.
 
 It runs one loop:
 
